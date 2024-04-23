@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "n1M1uRiXhbEkI1RP32p4ZjiSd9kattXViWgJpbxYoYt/0QjqOt1IvMgEu9eZv4JgoXvxD5Ajy0HKHp3ZGYOMTA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ex354446\\source\\repos\\GenHostname\\GenHostname\\GenHostname.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\soporte_local\\.nuget\\packages\\csvhelper\\31.0.2\\csvhelper.31.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,7 @@
+D:\DATOS\GenHostname\GenHostname.pdb
+D:\DATOS\GenHostname\D3DCompiler_47_cor3.dll
+D:\DATOS\GenHostname\PenImc_cor3.dll
+D:\DATOS\GenHostname\PresentationNative_cor3.dll
+D:\DATOS\GenHostname\vcruntime140_cor3.dll
+D:\DATOS\GenHostname\wpfgfx_cor3.dll
+D:\DATOS\GenHostname\GenHostname.exe

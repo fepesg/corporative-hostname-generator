@@ -1,0 +1,6 @@
+D:\DATOS\GenHostname\GenHostname.exe
+D:\DATOS\GenHostname\GenHostname.dll
+D:\DATOS\GenHostname\GenHostname.deps.json
+D:\DATOS\GenHostname\GenHostname.runtimeconfig.json
+D:\DATOS\GenHostname\GenHostname.pdb
+D:\DATOS\GenHostname\CsvHelper.dll
